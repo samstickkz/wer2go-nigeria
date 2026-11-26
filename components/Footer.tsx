@@ -104,8 +104,7 @@ export default function Footer() {
               />
             </span>
             <p className="mt-5 text-sm text-charcoal/65 leading-relaxed max-w-xs">
-              wer2 GO is the ride-hailing app born in Doha and built for
-              Nigeria. NIN-verified drivers, upfront fare estimates and an
+              wer2 GO is the ride-hailing app built for Nigeria. NIN-verified drivers, upfront fare estimates and an
               in-app SOS on every trip — live in {CITIES_PHRASE}.
             </p>
             <div className="mt-5 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 text-xs font-medium text-charcoal ring-1 ring-charcoal/10">
@@ -210,7 +209,7 @@ export default function Footer() {
 
         <div className="border-t border-charcoal/10 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-charcoal/55">
-            © 2026 wer2 GO. Operating in Doha, Qatar. On the road in Nigeria.
+            © 2026 wer2 GO. On the road across Nigeria.
           </p>
           <ul className="flex items-center gap-3 text-[11px] uppercase tracking-wider text-charcoal/55">
             {["EN", "HA", "IG", "YO"].map((l, i, arr) => (
