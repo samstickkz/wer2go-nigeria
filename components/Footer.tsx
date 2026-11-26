@@ -57,8 +57,8 @@ const socials = [
   },
   {
     Icon: MessageCircle,
-    label: "WhatsApp · +974 3153 1600",
-    href: "https://wa.me/97431531600",
+    label: `WhatsApp · ${CONTACT_PHONE_DISPLAY}`,
+    href: `https://wa.me/${CONTACT_PHONE.replace("+", "")}`,
   },
 ];
 
