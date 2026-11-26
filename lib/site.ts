@@ -54,5 +54,5 @@ export const DRIVER_URL = "https://driver.gower2.com";
 export const CONTACT_EMAIL = "contact@gower2.com";
 
 /** Nigeria support phone line. */
-export const CONTACT_PHONE = "+2348035409758";
-export const CONTACT_PHONE_DISPLAY = "+234 803 540 9758";
+export const CONTACT_PHONE = "+2348083034676";
+export const CONTACT_PHONE_DISPLAY = "+234 808 303 4676";

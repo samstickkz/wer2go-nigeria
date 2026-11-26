@@ -11,6 +11,7 @@ import {
   ChevronRight,
   Send,
   Phone,
+  Linkedin,
 } from "lucide-react";
 import { Reveal } from "./Reveal";
 import {
@@ -34,6 +35,16 @@ const infoLinks = [
   { label: "Privacy policy", href: "/privacy-policy", external: false },
 ];
 
+
+// lucide-react has no TikTok glyph; same 24x24 stroke-free mark, sized by className.
+function TikTokIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+      <path d="M16.6 3c.4 2.1 1.7 3.6 3.9 3.9v3.1c-1.4.1-2.7-.3-3.9-1v6.3c0 3.4-2.5 5.7-5.6 5.7-3.2 0-5.6-2.5-5.4-5.7.2-2.9 2.7-5.1 5.8-4.9v3.2c-1.3-.3-2.7.6-2.8 2-.1 1.3.9 2.4 2.3 2.4 1.3 0 2.3-1 2.3-2.4V3h3.4z" />
+    </svg>
+  );
+}
+
 const socials = [
   {
     Icon: Send,
@@ -47,8 +58,23 @@ const socials = [
   },
   {
     Icon: Facebook,
-    label: "Facebook page",
+    label: "Facebook · wer2 GO Nigeria",
+    href: "https://www.facebook.com/profile.php?id=61596736415889",
+  },
+  {
+    Icon: Facebook,
+    label: "Facebook · @wer2ride",
     href: "https://www.facebook.com/wer2ride/",
+  },
+  {
+    Icon: Linkedin,
+    label: "LinkedIn · wer2 GO",
+    href: "https://www.linkedin.com/company/wer2-go/",
+  },
+  {
+    Icon: TikTokIcon,
+    label: "TikTok · @wer2go2",
+    href: "https://www.tiktok.com/@wer2go2",
   },
   {
     Icon: Users,
@@ -141,7 +167,7 @@ export default function Footer() {
               Follow us
             </h3>
 
-            <ul className="mt-5 flex items-center gap-3">
+            <ul className="mt-5 flex flex-wrap items-center gap-3">
               {socials.map(({ Icon, label, href }) => (
                 <li key={label}>
                   <a

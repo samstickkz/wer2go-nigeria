@@ -130,6 +130,9 @@ export default function RootLayout({
           "https://gower2.com",
           "https://www.instagram.com/wer2ride/",
           "https://www.facebook.com/wer2ride/",
+          "https://www.facebook.com/profile.php?id=61596736415889",
+          "https://www.linkedin.com/company/wer2-go/",
+          "https://www.tiktok.com/@wer2go2",
           "https://t.me/wer2go_nigeria",
         ],
         contactPoint: [
