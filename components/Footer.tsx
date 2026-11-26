@@ -10,9 +10,16 @@ import {
   MapPin,
   ChevronRight,
   Send,
+  Phone,
 } from "lucide-react";
 import { Reveal } from "./Reveal";
-import { APPS_URL, CONTACT_EMAIL, CITIES_PHRASE } from "@/lib/site";
+import {
+  APPS_URL,
+  CONTACT_EMAIL,
+  CONTACT_PHONE,
+  CONTACT_PHONE_DISPLAY,
+  CITIES_PHRASE,
+} from "@/lib/site";
 import { CITIES } from "@/lib/cities";
 
 const infoLinks = [
@@ -85,6 +92,15 @@ export default function Footer() {
               Contact info
             </h3>
             <ul className="mt-5 space-y-4 text-sm text-charcoal/70">
+              <li className="flex items-start gap-3">
+                <Phone className="h-4 w-4 mt-0.5 text-brand" aria-hidden="true" />
+                <a
+                  href={`tel:${CONTACT_PHONE}`}
+                  className="inline-block py-2.5 hover:text-brand"
+                >
+                  {CONTACT_PHONE_DISPLAY}
+                </a>
+              </li>
               <li className="flex items-start gap-3">
                 <Mail className="h-4 w-4 mt-0.5 text-brand" aria-hidden="true" />
                 <a

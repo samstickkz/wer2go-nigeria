@@ -20,17 +20,18 @@ import { CITY_SLUGS } from "@/lib/cities";
  * adding a city still needs no edit here until its content is next changed.
  */
 const LAST_CONTENT_CHANGE: Record<string, string> = {
+  // 2026-11-26: shared Footer gained the Nigeria phone line (all pages).
   // 2026-09-02: homepage FAQ gained a "how much does a ride cost" answer
   // (rendered copy + FAQPage schema).
-  "/": "2026-09-02",
+  "/": "2026-11-26",
   // 2026-08-16: shared Footer city strip + derived five-city phrasing.
-  "/drive": "2026-08-16",
-  "/abuja": "2026-08-16",
-  "/port-harcourt": "2026-08-16",
-  "/uyo": "2026-08-16",
-  "/kano": "2026-08-16",
-  "/lagos": "2026-08-16",
-  "/privacy-policy": "2026-08-16",
+  "/drive": "2026-11-26",
+  "/abuja": "2026-11-26",
+  "/port-harcourt": "2026-11-26",
+  "/uyo": "2026-11-26",
+  "/kano": "2026-11-26",
+  "/lagos": "2026-11-26",
+  "/privacy-policy": "2026-11-26",
 };
 
 const BUILD_DATE = new Date();
